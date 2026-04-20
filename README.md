@@ -12,5 +12,4 @@ I build Android apps using modern tools like Retrofit,Room, Hilt, and MVVM.
 - Room
 
 ### Projects
-- Weather App
 - Notes App
